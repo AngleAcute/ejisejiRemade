@@ -1,0 +1,22 @@
+
+
+#imageGrid{
+	gap: 10px;
+	grid-template-columns: repeat(6, auto);
+}
+
+.card{
+	max-width: 200px;
+}
+
+.set{
+	display: grid;
+	height: 150px;
+	width: 200px;
+	place-items: center;
+
+	> img{
+		max-width: 100%;
+		max-height: 100%;
+	}
+}
