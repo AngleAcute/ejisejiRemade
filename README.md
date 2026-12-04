@@ -1,0 +1,1 @@
+Here you can choose a pack, see all the cards inside, and their value! Easily find the estimated value of your card (correct-ish)
