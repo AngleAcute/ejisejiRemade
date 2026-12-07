@@ -5,8 +5,8 @@ async function callSet() {
  	  headers: {"X-Api-Key": "pk_live_cee1c66c08159f5792566ef7f2516c7a1d4445ad7e5c7ced90706dcb23e9db76", Authorization: "Bearer pk_live_cee1c66c08159f5792566ef7f2516c7a1d4445ad7e5c7ced90706dcb23e9db76"}
  	})
  	const setsJson = await data.json()
- 	const setsArray = setJson.data
- 	setArray.forEach((packId, i)=>{
+ 	const setsArray = setsJson.data
+ 	setsArray.forEach((packId, i)=>{
  		if (packId.logo_url != null) {
  			const newSet = document.createElement("a")
  			const newSetImg = document.createElement("img")
