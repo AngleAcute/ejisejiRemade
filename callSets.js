@@ -6,15 +6,15 @@ async function callSet() {
  	})
  	const setsJson = await data.json()
  	const setsArray = setsJson.data
- 	setsArray.forEach((packId, i)=>{
- 		if (packId.logo_url != null) {
+ 	setsArray.forEach((setId, i)=>{
+ 		if (setId.logo_url != null) {
  			const newSet = document.createElement("a")
  			const newSetImg = document.createElement("img")
- 			newSetImg.src = packId.logo_url
+ 			newSetImg.src = setId.logo_url
  			grid.appendChild(newSet)
  			newSet.appendChild(newSetImg)
  			newSet.classList.add("set")
- 			newSet.href = "set.html?id=" + packId.id
+ 			newSet.href = "set.html?id=" + setId.id
  		}
  	})
 }
